@@ -1,0 +1,50 @@
+{
+  "name": "koishi-plugin-daily-life",
+  "version": "1.2.0",
+  "description": "deepseekapi-chat 插件的日常生活系统模块，提供用户日常活动记录、兴趣爱好分析和个性化建议功能，增强生活感",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "koishi",
+    "plugin",
+    "memory",
+    "context",
+    "group-chat",
+    "ai",
+    "middleware",
+    "deepseek",
+    "openai"
+  ],
+  "author": "YourName",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "koishi": {
+    "description": {
+      "en": "Daily life system module for deepseekapi-chat plugin. Provides user daily activity logging, interest analysis, and personalized suggestions to enhance life awareness.",
+      "zh": "deepseekapi-chat 插件的日常生活系统模块，提供用户日常活动记录、兴趣爱好分析和个性化建议功能，增强生活感。"
+    },
+    "service": {
+      "required": [
+        "database"
+      ],
+      "optional": [],
+      "implements": [
+        "daily-life"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "koishi": "^4.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "node-cron": "^4.2.1"
+  }
+}
